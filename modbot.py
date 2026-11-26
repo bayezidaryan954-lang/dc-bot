@@ -16,8 +16,7 @@ from discord.ext import commands
 TOKEN = os.getenv("DISCORD_TOKEN") or os.getenv("BOT_TOKEN")
 TEST_GUILD_ID = 0
 DATA_FILE = "modbot_data.json"
-REJOIN_CONTACT = "sojib_rema"
-REJOIN_CONTACT_2 = "bsw_77"
+REJOIN_CONTACT = "server moderator"
 
 # ------------------------- Intents ---------------------------
 intents = discord.Intents.default()
@@ -522,7 +521,7 @@ async def on_member_join(member: discord.Member):
                     save_data()
                     dm_text = (
                         f"🔨 You have been banned from **{member.guild.name}** for breaking server rules **(Rejoin)**!\n"
-                        f"Contact with **{REJOIN_CONTACT}** or **{REJOIN_CONTACT_2}** to unban 🔰"
+                        f"Contact with **{REJOIN_CONTACT}** to unban 🔰"
                     )
                     # FIX: send as embed with image so link text doesn't show
                     dm_embed = discord.Embed(
